@@ -20,6 +20,13 @@ public class Produce {
     public Produce(){
     }
 
+    public Produce(String name, LocalDate bbd, Integer price, Integer quantity){
+        this.name = name;
+        this.bbd = bbd;
+        this.price = price;
+        this.quantity = quantity;
+    }
+
     public Produce(String name, String farm,  LocalDate bbd, Integer price, Integer quantity){
         this.name = name;
         this.farm = farm;
@@ -46,6 +53,10 @@ public class Produce {
 
     public Integer getQuantity() {
         return quantity;
+    }
+
+    public void setFarm(String farm){
+        this.farm = farm;
     }
 
     @Override
