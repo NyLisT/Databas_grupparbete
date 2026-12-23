@@ -35,6 +35,8 @@ public class Produce {
         this.quantity = quantity;
     }
 
+    public String getId(){ return id;}
+
     public String getName() {
         return name;
     }
@@ -51,6 +53,7 @@ public class Produce {
         return price;
     }
 
+
     public Integer getQuantity() {
         return quantity;
     }
@@ -58,6 +61,7 @@ public class Produce {
     public void setFarm(String farm){
         this.farm = farm;
     }
+
 
     @Override
     public String toString() {
