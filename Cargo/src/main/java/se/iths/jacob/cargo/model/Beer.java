@@ -1,5 +1,6 @@
 package se.iths.jacob.cargo.model;
 
+import org.jetbrains.annotations.NotNull;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
@@ -9,19 +10,14 @@ public class Beer {
 
     @Id
     private String id;
+    @NotNull
     private String percentage;
+
     private String brand;
     private String type;
 
-    public Beer() {
-    }
 
     public Beer(String percentage, String brand, String type) {
-    }
-
-
-    public Beer(String id, String percentage, String brand, String type) {
-        this.id = id;
         this.percentage = percentage;
         this.brand = brand;
         this.type = type;
