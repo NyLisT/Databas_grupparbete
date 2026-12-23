@@ -13,20 +13,20 @@ public class Beer {
     @NotNull
     private String percentage;
 
-    private String brand;
+    private String name;
     private String type;
 
 
-    public Beer(String percentage, String brand, String type) {
+    public Beer(String percentage, String name, String type) {
         this.percentage = percentage;
-        this.brand = brand;
+        this.name = name;
         this.type = type;
     }
 
     @Override
     public String toString() {
         return "Beers{" +
-                "percentage='" + percentage + '\'' +
+                "name='" + percentage + '\'' +
                 '}';
     }
 
@@ -38,8 +38,8 @@ public class Beer {
         return percentage;
     }
 
-    public String getBrand() {
-        return brand;
+    public String getname() {
+        return name;
     }
 
     public String getType() {
