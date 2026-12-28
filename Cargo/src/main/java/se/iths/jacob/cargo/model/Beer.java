@@ -10,14 +10,13 @@ public class Beer {
 
     @Id
     private String id;
-    @NotNull
-    private String percentage;
+    private double percentage;
 
     private String name;
     private String type;
 
 
-    public Beer(String percentage, String name, String type) {
+    public Beer(double percentage, String name, String type) {
         this.percentage = percentage;
         this.name = name;
         this.type = type;
@@ -34,7 +33,7 @@ public class Beer {
         return id;
     }
 
-    public String getPercentage() {
+    public double getPercentage() {
         return percentage;
     }
 

@@ -25,14 +25,14 @@ public class BeerRepositoryTest {
 
     @Test
     void saveAndFindBeer() {
-        Beer beer = new Beer("5", "Carlsberg", "Lager");
+        Beer beer = new Beer(5.0, "Carlsberg", "Lager");
         Beer savedBeer = beerRepository.save(beer);
         Optional<Beer> found = beerRepository.findById(savedBeer.getId());
     }
 
     @Test
     void testValidationRules() {
-        Beer beer = new Beer(null, "Carlsberg", "Lager");
+        Beer beer = new Beer(5, null, "Lager");
 
         assertThrows(DataIntegrityViolationException.class, () -> beerRepository.save(beer));
     }
