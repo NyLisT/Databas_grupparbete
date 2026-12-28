@@ -1,7 +1,9 @@
-Java version : 25
-Spring boot version : 4.2 (nyaste)
-Vår gemensamma databas heter Cargo, en sändning med olika gods.
-Testdatabasen heter Cargo_test, väldigt lätt att komma ihåg
+## Gruppinlämning - Cargo
+
+- **Java-version:** 25
+- **Spring Boot-version:** 4.2.1
+- **Ordinarie databas:** `cargo`
+- **Testdatabas:** `cargo_test`
 
 ---
 Jacob
@@ -35,3 +37,37 @@ Valideringsregel:
 }
 }
 }
+
+---
+
+## Electronics - Rami Aldelemi
+
+**Collection:** `electronics`
+**Java-Class:** `Electronics`
+
+| MongoDB-fält | BSON-typ   | Java-fält  | Java-typ  | Krav                  |
+|--------------|------------|------------|-----------|-----------------------|
+| `_id`        | `objectId` | `id`       | `String`  | Genereras automatiskt |
+| `name`       | `string`   | `name`     | `String`  | Obligatoriskt         |
+| `price`      | `double`   | `price`    | `Double`  | Valfritt              |
+| `quantity`   | `int`      | `quantity` | `Integer` | Valfritt              |
+
+### Validering MongoDB Atlas
+
+**Validation Action:** `Error`
+**Validation Level:** `Strict`
+
+```json
+{
+  "$jsonSchema": {
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "bsonType": "string"
+      }
+    }
+  }
+}
+```
